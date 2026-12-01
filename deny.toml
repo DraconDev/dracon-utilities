@@ -10,7 +10,11 @@ all-features = false
 [advisories]
 unmaintained = "workspace"
 unsound = "all"
-ignore = []
+# RUSTSEC-2026-0620 affects the optional AVX-512 backend. This workspace
+# builds on stable Rust without AVX-512 backend flags, and its x25519-dalek
+# usage is explicitly unaffected by the advisory. Revisit when the age and
+# ed25519-dalek dependency chain can move to curve25519-dalek >= 5.1.0.
+ignore = ["RUSTSEC-2026-0620"]
 
 [bans]
 # Every currently accepted duplicate is listed below with its transitive
