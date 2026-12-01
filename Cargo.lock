@@ -898,7 +898,7 @@ dependencies = [
 
 [[package]]
 name = "dracon-security"
-version = "0.4.0"
+version = "0.4.1"
 dependencies = [
  "aes",
  "aes-gcm",
@@ -1004,7 +1004,7 @@ dependencies = [
 
 [[package]]
 name = "dracon-warden"
-version = "0.113.17"
+version = "0.113.18"
 dependencies = [
  "age",
  "anyhow",
