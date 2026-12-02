@@ -389,7 +389,7 @@ I’ll inspect the repository’s existing secret-incident guidance first, then 
     docs/design/audit-2026-06-26/annex-migration-evidence/02-implementation-plan.md:55:   Credentials picked up from `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` env vars (set from `web/music/.env.ovh`).
     docs/design/daemon-push-ahead-bypass-2026-09-26.md:33:  pre-push hooks (a secrets/BAD_AUTHORS refusal still blocks).
     docs/design/mirror-only-push-and-empty-repo-remotes-2026-06-20.md:87:Codeberg auto-create needs an API token. The operator's Codeberg token historically lives in `~/.dracon/secrets/pat/codeberg.env`, while `load_secret()` only checked `~/.dracon/utilities/sync/secrets`. The daemon now falls back to the legacy PAT directory for Codeberg auto-create, without printing or exposing token values.
-    docs/design/mirror-only-push-and-empty-repo-remotes-2026-06-20.md:128:This matters because the warden pre-push hook scans the pushed diff for plaintext secret patterns. A unit test fixture containing the standard AWS example key (`[DRACON_SECRET:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBlU1A2cU51V2hHWGZ3WGRtOTlxZHFyMHVERkY1by9NUjNJVzllbjhQUUdvClc4L1VkY1hTUlJ5YnNwd3F6d1JXRWhyWlVkOUpWYSs1VHl1ZWs2M2VpMm8KLT4gWDI1NTE5IEFQaURqY2hRSURYcHUzWGgvYkZ3NXRJczhyWmtWb1dOR2h5VkFZWkp5eDAKZ044Y2FVWWQrbjhZSXBnc2Q5RjFtRGY0ajU5dWNFekFuem85YjhLY2ZySQotPiBYMjU1MTkgTFd3RTVGY0l3dE1jTFlZTm9jNUozNW1MMHJMMFp5VVVRMWtiVDZkSTFRUQpZZGZYbGNtd0dNTEtCcExmbG1CeWJKd2lxUU9waFlycVVHWlhwUFhrN1djCi0+IFgyNTUxOSBFcFQvTXhiRC81S1RMRmtkcUZCNlY4OE5ZTjJUQitlbURka3UvaXBRbXhRCkVCUnExMjM2c2lkcmtlU0Vsb0tIOHlKTXhZNGU0aUYwa24zTDZHU1p6T1EKLT4gWDI1NTE5IEVtQ3o4cGFubTlXY0RMWmhqTlp0UWo5R1pPR2gzRWpkbnBWQ0dWU01IQTQKdUFkNFhyM1hrU2hnaFc4aGd3bHRuZ1BEL1llKzFPWS90SlBLcUVZVzZiRQotPiBMUi1ncmVhc2UKRFhiaE9Ja1BmRkhWVU80KzZTeVZOdGhac2Ftc1NjNEsxQW5nM3pLSERrcGI2YWVmeVBFbVlXZzBxSlg1cVJvbwo3V25GTXN1eHZUQTRKNk5jYncyU24rMy83L3BOOU9CQVh2SXFyNnl3RXBJTnBSb1VvWGZXUThjeVlUR2E2bzIyCkQrRk8KLS0tIFdzVTFQZjlaWjdUMGR6WENUVzBqbkNscWN4MlpyT1Y0bWpodlJ0RUV1Y0UKFrTfkGk2TqQ7tIY7DnPVt48wa2xX9uJvo+IXMmNi/Qi1QUu6HyEjXNRiBQfCbHqdVBRnkQ==]`) previously caused `dracon-code` to fail all mirror pushes. The daemon should not be blocked by its own defensive hook when its separate security checks have already run.
+    docs/design/mirror-only-push-and-empty-repo-remotes-2026-06-20.md:128:This matters because the warden pre-push hook scans the pushed diff for plaintext secret patterns. A unit test fixture containing the standard AWS example key (`[credential redacted]`) previously caused `dracon-code` to fail all mirror pushes. The daemon should not be blocked by its own defensive hook when its separate security checks have already run.
     docs/design/mirror-only-push-and-empty-repo-remotes-2026-06-20.md:192:- The daemon does not print secret values when loading legacy PAT files.
     docs/design/release-process-2026-06-21.md:29:- `DraconDev/dracon-warden-secret-encrypt-age-git-filter`
     docs/design/release-process-2026-06-21.md:124:## Secrets handling
@@ -10160,7 +10160,7 @@ The hardened `.gitattributes` is now on GitHub. I’m closing the remaining acti
     urllib.error.HTTPError: HTTP Error 400: Bad Request
     token.json {}
     token.json {
-      "access_token": "ya29.a0AehfTOnly6u8y1euccVGUgHX_FgGXTt-LrRu4gy64aWtbE8FxgSWf4F-pXUoPgU6wp4bz04piqHWX3mJ0CX3ZNHcG5P8bxQUcPYQtsJKA_fy_-hCkekMDHZVhV4SK0BCPuD6xoVsgGi3IfRgFeqJWjJI_T7Po8J87ErQstGjJTo4EvXmSbN8l5A9n6N0ZOv8FFQAWwFvUQaCgYKAaMSARASFQHGX2Mi6unAoxTHr1Nstp4JLugXqQ0209",
+      "access_token": "[Google OAuth credential redacted]",
       "refresh_token": "[REDACTED_GOOGLE_OAUTH_REFRESH_TOKEN]",
       "expires_at": 1795398070372,
       "scope": "https://www.googleapis.com/auth/calendar.calendarlist.readonly https://www.googleapis.com/auth/calendar.events"
@@ -12192,7 +12192,7 @@ The first fixture verified that Warden produced a marker for the access token. T
     89:fn inline_key_tag_with_exterior_newline_reuses_only_exact_plaintext_and_layout() {
     90-    let s = security();
     91-    let plain = format!(
-    92-        "[DRACON_SECRET:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBTY3ZBUG1PL3pHaitHTlBVR1duTElOOGVzS1JJam93cmdOdVo3YnFLK0Q4Cmpxd1JnWHNheUhCbGZSY0dpM2JmdzZpYlpMWGJhMm1lM01zOXZBQThSYW8KLT4gWDI1NTE5IHBiSlVNRlVEdzJKcWhLYUY0S3JYMHp3K3o4MTUwSzhLa3pSUXVVTXM4RFUKTEpDZVVtd1IxTHNoRE13ZldoYXZxMmRqV0kwUFlzR1JGUm9IUkJXWTZMUQotPiBYMjU1MTkgdTVxdlloKytzT0hPNXBKcmxvV0t2ZVpqeWtITVVLbUp6Wkh6bmxnZGhBdwpxUG5MV1VCMng3RWg0NEVLcFFOMXk0NmpuK0lTTWV6ZGk2SjhOcGxEMGJVCi0+IFgyNTUxOSBmT0MrRnYvZEpWbDRycXBLTk81cHdaL1J2VHZiRUZqdGtvVTl6WjFxaDFVCmVldjNBRzlMTHhMTlErZGtTU1kxcTVTclE1ZC9HRE1CbEkzc1lnMkRaQVUKLT4gWDI1NTE5IHg3K2tRZmlhN3NEYUgrSVhzTWorcTZKZDJKbVhsUXJyenMrZDRhNndEaGMKTWp1OGw2ckM4WFY2WHQrYnk0RW5ZanFwdVpmbWsvTDZTM05zdTI4OWwvWQotPiB2eidlakwtZ3JlYXNlIEtTJzUgR257ZE9PMG8KQWJUSDd6ZThMbWw5eW1IVFdwRnJNUncwVHdEYUk4aXI0ejJPSzJtSUkyNjZjczFBVnprejF6UVo5YjdsejNURQovMFBqZkYzM3g0Q0VTZld5R2cwdmhVK01YQWxOZG9DOE9jY1R2VlBSbU9RZ0RPOAotLS0gNmY0RnFMdzFsNk4xUi9HQWMzSThyK2VzR3J5VnFwTVJ3WVY5U0RXUXNqbwqLH4FPPqTVrbWOy5GX0/9nHfN8c828vV+PWQgaxMB+saHVgQqBU2ZL2IBdYsu8Mtl0wKzMozLj2nBfyezyEyEA1z6gcx4+JG6RbH9ZH36dscbMXCJIBCVGONujI7MhF9X/XLWP1Y1Ij5VX]\n",
+    92-        "[credential redacted]\n",
     93-        "QUJD".repeat(60)
     94-    );
     95-    let old = s
@@ -12348,7 +12348,7 @@ The first fixture verified that Warden produced a marker for the access token. T
     fn inline_key_tag_with_exterior_newline_reuses_only_exact_plaintext_and_layout() {
         let s = security();
         let plain = format!(
-            "[DRACON_SECRET:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSAybkNsbis5RmJkK0FsVzR1LzZWRWV3ZmcrSmFtcDZKeUJvL0lTVUxMNEVZCnR4TGxaazBibXB5SG9nNEd2eFpPc1FVNWtVZ2RqQitLc1FLejdQSzNxWEkKLT4gWDI1NTE5IDlDMDh2ODNPWkhVbXNiSndET3BSODhKRUFKVE1acmU3VlBzbTcrR3M0RHMKSU1TMEFEVHpTUmh2dmY0d1g5b2x3WEh3TmoyWlZtUU1RL1FaaHFuYTJxTQotPiBYMjU1MTkgRVViSEZwSG5QMjQwVlVrcVN6MG5kR2Z0QnRjU0F0UENNK1J6R1RvYW94Ywp2NDVrRUR2SnQ0QkdFUjF4ZmU1anMvcnFCdWtrKy84OHB5NjBrc05aazk0Ci0+IFgyNTUxOSBNL0dhRUdiNHJPMUlkZVNMaDY1ajVWNjVHZWFPcU9tYXZELzFja25DUUdvCjBrRmdjalkzUk5RWElNNUp0ckVHdng5bmtVRU9vcmt5QTNmMGM5TWIwUGsKLT4gWDI1NTE5IG1kaHlaNm1jSHFXSXZubjRsT25JSGM3L1VLbXZQNjc4Y2tuQUJqUnBLaWsKS0V0RnYvN0JZc0pNTy9raTIvNTlEekJyUU81WnprempCQkl5ay9ILzdnRQotPiBkMX0nXl1wLWdyZWFzZSAjaCNGLnFSID8gaEwKWWlPcHhoQVI4U2haSTJXcwotLS0gM3NwNjZ6Y3VaUzVoY2swN0trZFZqWjBURmoveDk2Q3d3N0ljdmJyakRKQQqXMGn/9zh+TnJ0OsKZ2VaEzicr9szlFe44srUjg8u7whygPmrlgbtxrybAfMiRo8i98MwI9zSBpcpwP52VVhmwKxWOiTX6UFWLKiA3Y6tFPOc8gxC6lUdNTOkBOtKYUI1cdRvxLO00Jx2v]\n",
+            "[credential redacted]\n",
             "QUJD".repeat(60)
         );
         let old = s
@@ -12635,7 +12635,7 @@ The first fixture verified that Warden produced a marker for the access token. T
     fn inline_key_tag_with_exterior_newline_reuses_only_exact_plaintext_and_layout() {
         let s = security();
         let plain = format!(
-            "[DRACON_SECRET:YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBTSGg0NG9JZ3hKN3EvdlQrRVpTTUREM2J5MWJRZ2pzcjg0b2FndzJDTlVvCkhDRVVnOUFvenk3NzVNbzRVcTVNampPQndiYjQxQ2pWOWhuY1JvUlZqTEkKLT4gWDI1NTE5IDNYaDJMbDhhQlVDZEJWR3dqQXNTaGwySUtBRkxQQnFoTTFZV1lDTW5FMmsKbEs0b2xGbVp1YVlRc094WkVhS3IxNzhBcWc4TnRibm50QzY4N1pXb3Q0cwotPiBYMjU1MTkgbU1KL0FaZXdJQStRNnIwVVY3ai9OR2daWVRKK1R5QzFGVHRnSjQwS3JoMAoxUEZFVHE3clMzYzB0OTViOXR6S0tlNEJUejlIaW9DTktnS1R0a0Q0L2tFCi0+IFgyNTUxOSAzWHBvUmRkQUxHeTd0YnptR0xWN2tGRWY1VjdOb2Q5VTZTL1ZDUkZlbUhJCnZKbVdaa2ZQMlJUOTZadmJlUCt6UmxBTkZyQnVjSXRUN1E2RVMydS8xQ2MKLT4gWDI1NTE5IHNSeFJIOUtxU0J2bEJEalh6Q0VqQWdZQjlNRmZlUUhEQWNJQ2tjbkM3UUkKWFF3Yks0bU8xUDRPeWNLYWoxdE1zcTYrcFIzSTJNWk9BUUZPaG9LUTN3bwotPiBcLj5vLWdyZWFzZSBUIG9CdDAwICI9Qn5bKScKSytyeFlJTW1CQVZVdVU2R0xGaDNnWFRGOUd0QjR1VHM2dktiTG52Ym1mL01Wbjl1WVU0WG84V3VDeDBXanYxMApFaGlQTWpOVnhCUjNRdFpnMExaRFZTckdFUHNmNGtjK0FBWEcxak0KLS0tIDlFMFhkSHozUEhqbE1DcHdjaldGNTdFVXNzMGp5dndjajBTWXNqS2xKamMKzgPmC69W4NZUI3Gu+pHkpbIx7TwwGeoxqF18QA8/DNmlgGGm5XCqyCWPTFvwy/2Y0jbbPF3c2ds5kwXfqN+Yn7X6ibKmHzIPEJqURi8WJC86JBGLeegzdcKWVGojPHc+xJEkXPYmCjjwaw==]\n",
+            "[credential redacted]\n",
             "QUJD".repeat(60)
         );
         let old = s
