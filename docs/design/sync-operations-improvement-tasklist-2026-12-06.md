@@ -17,6 +17,7 @@ Date: 2026-12-06
 - [x] Parse the current `Stuck Ahead (Unpushed)` alert wording.
 - [x] Run the notifier service successfully and verify the cursor advances.
 - [x] Publish the notifier fix through the `.dracon` repository.
+- [x] Repair the `ai-auto-writer` publication failure by uploading its missing LFS object and verify the branch converges at 0/0.
 
 ## Priority 1
 
@@ -48,6 +49,19 @@ Acceptance checks:
 - `dracon-sync repos` reports queued age and active owner consistently.
 
 ## Priority 2
+
+### Preflight LFS completeness before branch publication
+
+Owner: dracon-sync
+
+Before attempting a branch push, compare the LFS objects referenced by the outgoing range with the remote LFS store. Report the missing object IDs directly and avoid repeated whole-branch retries until the objects are available.
+
+Acceptance checks:
+
+- A missing remote LFS object is identified before the branch push is retried repeatedly.
+- The diagnostic names the object ID and the affected path when available.
+- Uploading the missing object allows the existing branch push to converge without rewriting commits.
+- A genuine LFS upload failure remains distinct from a Git branch rejection.
 
 ### Add a spool growth circuit breaker
 
