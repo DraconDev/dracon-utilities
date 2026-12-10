@@ -931,7 +931,7 @@ dependencies = [
 
 [[package]]
 name = "dracon-sync"
-version = "0.114.1"
+version = "0.114.2"
 dependencies = [
  "anyhow",
  "clap",
@@ -1004,7 +1004,7 @@ dependencies = [
 
 [[package]]
 name = "dracon-warden"
-version = "0.113.18"
+version = "0.113.19"
 dependencies = [
  "age",
  "anyhow",
