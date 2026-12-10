@@ -160,4 +160,4 @@ in [docs/README.md](docs/README.md) (design index).
 
 ## License
 
-AGPL-3.0-only — see [LICENSE](LICENSE) for details.
+MIT — see [LICENSE](LICENSE) for details.

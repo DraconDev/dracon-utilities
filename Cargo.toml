@@ -44,7 +44,7 @@ resolver = "2"
 
 [workspace.package]
 edition = "2021"
-license = "AGPL-3.0-only"
+license = "MIT"
 
 # Profile tuning shared across all members. Release builds use LTO
 # + single codegen unit so the daemon binaries match what `cargo
