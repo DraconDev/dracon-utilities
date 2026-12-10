@@ -51,7 +51,11 @@ License audit of the 401 remote-only repos (REST `license.spdx_id`):
 373 eligible repos were updated directly via the Contents API
 (277 created, 96 replaced, 0 failures), commit message
 `license: switch to MIT`. GitHub license detection confirms `MIT` on
-spot checks.
+spot checks. A second pass over the same 373 repos updated stale
+license references inside root `README.md` (18 repos), `Cargo.toml`,
+`package.json`, and `pyproject.toml` (22 repos), 0 failures — e.g. the
+dual-license README blocks and `AGPL-3.0-only` manifest fields in
+`Junk-Runner-bevy` and `SamAI` now read MIT.
 
 ## Caveats
 
