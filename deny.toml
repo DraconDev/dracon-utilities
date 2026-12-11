@@ -53,7 +53,9 @@ skip = [
     { crate = "toml_datetime@1.1", reason = "zbus/proc-macro-crate dependency chain" },
     { crate = "toml_edit@0.22", reason = "toml 0.8 dependency chain" },
     { crate = "toml_edit@0.25", reason = "zbus/proc-macro-crate dependency chain" },
-    { crate = "winnow@0.7", reason = "toml_edit 0.22/toml 0.8 dependency chain" },
+    { crate = "thiserror@1.0", reason = "legacy workspace dependency chain; ratatui uses thiserror 2" },
+    { crate = "thiserror@2.0", reason = "ratatui widget stack; legacy workspace crates remain on thiserror 1" },
+    { crate = "winnow@0.7", reason = "toml_edit 0.22/toml 0.8 dependency chain" }
     { crate = "winnow@1.0", reason = "zbus/toml_edit 0.25 dependency chain" },
 ]
 
@@ -78,6 +80,7 @@ allow = [
     "ISC",
     "Unlicense",
     "MPL-2.0",
+    "Zlib",
     "CDLA-Permissive-2.0",
     "AGPL-3.0-only",
 ]
