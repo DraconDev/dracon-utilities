@@ -1,8 +1,0 @@
-{
-  "system_root": "/home/dracon/.dracon",
-  "nixos_root": "/home/dracon/.dracon/nixos",
-  "sync_policy": "/home/dracon/.dracon/utilities/sync/dracon-sync.toml",
-  "system_policy": "/home/dracon/.dracon/utilities/system/dracon-system.toml",
-  "system_policy_exists": true,
-  "sync_service_active": true
-}
