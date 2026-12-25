@@ -212,9 +212,14 @@
             # writable HOME (caches/state live under $HOME).
             preCheck = ''
               export HOME=$TMPDIR
-              git config --global user.email "nix-sandbox@example.test"
-              git config --global user.name "nix-sandbox"
-              git config --global init.defaultBranch main
+              # Same trusted identity as preBuild, at the default path too:
+              # helpers that clear GIT_* variables read $HOME/.gitconfig,
+              # and an untrusted identity makes sync refuse to commit.
+              cp "$GIT_CONFIG_GLOBAL" "$HOME/.gitconfig"
+              # .cargo/config.toml points at target/debug; Nix builds the
+              # helper under target/<triple>/release.
+              export DRACON_EPOCH_TEST_HELPER="$(echo "$PWD"/target/*/release/dracon-sync)"
+              test -x "$DRACON_EPOCH_TEST_HELPER"
               # ssh -F on a MISSING file is fatal (unlike the default
               # ~/.ssh/config); every ssh push passes -F
               # $HOME/.dracon/secrets/ssh/config, so seed an empty one.
@@ -249,11 +254,6 @@
               # tree stays clean and the no-commit branch maps the same
               # shield to NothingToDo. Same shield, different label.
               "--skip" "sync::tests::test_forge_incident_declares_and_shields"
-              # Pinned-renderer width quirk (renders a 453-wide line at
-              # width 165); the current worktree renders correctly
-              # (verified with an empty environment). Re-check after
-              # the next repin moves past the pinned rev.
-              "--skip" "report::tests::rich_table_renders_single_line_rows_at_supported_widths"
             ];
           });
 
