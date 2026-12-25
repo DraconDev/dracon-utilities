@@ -3,11 +3,11 @@
     "dracon-sync-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798239509,
-        "narHash": "sha256-xWUwvuX3yU+LGspGZJ4cus8bki1ZYUSdKhvu45qWd1I=",
+        "lastModified": 1798241184,
+        "narHash": "sha256-bnfWRkLUTyLsbWwk+dJ3T3ylSLJS5CvIPy3dFM33J+k=",
         "owner": "DraconDev",
         "repo": "dracon-sync",
-        "rev": "e98d97e04c1c713e010021372c65757486aa4f0a",
+        "rev": "7d749745699808f9fcbfbcdd4322bc2057c4898a",
         "type": "github"
       },
       "original": {
@@ -20,11 +20,11 @@
     "dracon-system-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798239687,
-        "narHash": "sha256-cIZ5OET/kj0xLHAO1t+p1nKWaNq5Xct7oC10TpKDLQ4=",
+        "lastModified": 1798241195,
+        "narHash": "sha256-05tiNBwVbYdSk9xAhsZcOv2zqn+jWXctYg7MvVAFAFw=",
         "owner": "DraconDev",
         "repo": "dracon-system",
-        "rev": "59312b79e42bbc5008979efccd707602ca042eed",
+        "rev": "0500b030ed8138e77098517558986d429134419b",
         "type": "github"
       },
       "original": {
@@ -37,11 +37,11 @@
     "dracon-warden-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798239786,
-        "narHash": "sha256-8/Sfn8DcRwJxMmHEzPbzjrakJj8cQI5n2YHtowySxfk=",
+        "lastModified": 1798241192,
+        "narHash": "sha256-q02m2VodWiE9jmIZrAtKgjeOI9uWyDhsBE8UXVYM1oI=",
         "owner": "DraconDev",
         "repo": "dracon-warden",
-        "rev": "69d258f1cffd6eb155b1ab074a8b807b4f674d4b",
+        "rev": "bcb4b114566a5e6db0eae70bab729fa428e44fa5",
         "type": "github"
       },
       "original": {

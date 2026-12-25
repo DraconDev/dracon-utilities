@@ -27,17 +27,17 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: e98d97e04c1c713e010021372c65757486aa4f0a
+          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-system
-          ref: 59312b79e42bbc5008979efccd707602ca042eed
+          ref: 0500b030ed8138e77098517558986d429134419b
           path: dracon-system
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: 69d258f1cffd6eb155b1ab074a8b807b4f674d4b
+          ref: bcb4b114566a5e6db0eae70bab729fa428e44fa5
           path: dracon-warden
 
 
@@ -80,17 +80,17 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: e98d97e04c1c713e010021372c65757486aa4f0a
+          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-system
-          ref: 59312b79e42bbc5008979efccd707602ca042eed
+          ref: 0500b030ed8138e77098517558986d429134419b
           path: dracon-system
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: 69d258f1cffd6eb155b1ab074a8b807b4f674d4b
+          ref: bcb4b114566a5e6db0eae70bab729fa428e44fa5
           path: dracon-warden
 
 
@@ -159,17 +159,17 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: e98d97e04c1c713e010021372c65757486aa4f0a
+          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-system
-          ref: 59312b79e42bbc5008979efccd707602ca042eed
+          ref: 0500b030ed8138e77098517558986d429134419b
           path: dracon-system
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: 69d258f1cffd6eb155b1ab074a8b807b4f674d4b
+          ref: bcb4b114566a5e6db0eae70bab729fa428e44fa5
           path: dracon-warden
 
 
@@ -215,17 +215,17 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: e98d97e04c1c713e010021372c65757486aa4f0a
+          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-system
-          ref: 59312b79e42bbc5008979efccd707602ca042eed
+          ref: 0500b030ed8138e77098517558986d429134419b
           path: dracon-system
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: 69d258f1cffd6eb155b1ab074a8b807b4f674d4b
+          ref: bcb4b114566a5e6db0eae70bab729fa428e44fa5
           path: dracon-warden
 
       - name: Install shellcheck
@@ -369,17 +369,17 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: e98d97e04c1c713e010021372c65757486aa4f0a
+          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-system
-          ref: 59312b79e42bbc5008979efccd707602ca042eed
+          ref: 0500b030ed8138e77098517558986d429134419b
           path: dracon-system
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: 69d258f1cffd6eb155b1ab074a8b807b4f674d4b
+          ref: bcb4b114566a5e6db0eae70bab729fa428e44fa5
           path: dracon-warden
 
 
@@ -460,17 +460,17 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: e98d97e04c1c713e010021372c65757486aa4f0a
+          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-system
-          ref: 59312b79e42bbc5008979efccd707602ca042eed
+          ref: 0500b030ed8138e77098517558986d429134419b
           path: dracon-system
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: 69d258f1cffd6eb155b1ab074a8b807b4f674d4b
+          ref: bcb4b114566a5e6db0eae70bab729fa428e44fa5
           path: dracon-warden
 
 
@@ -524,17 +524,17 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: e98d97e04c1c713e010021372c65757486aa4f0a
+          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-system
-          ref: 59312b79e42bbc5008979efccd707602ca042eed
+          ref: 0500b030ed8138e77098517558986d429134419b
           path: dracon-system
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: 69d258f1cffd6eb155b1ab074a8b807b4f674d4b
+          ref: bcb4b114566a5e6db0eae70bab729fa428e44fa5
           path: dracon-warden
 
       - name: Install Nix
