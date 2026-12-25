@@ -119,7 +119,7 @@ echo "== 2. clearing the root-owned coredumps =="
 # 494 entries, 4.1 GB, all written by systemd-coredump as root. The ten
 # newest are kept, in case a crash still needs looking at.
 before=$(du -sm /var/lib/systemd/coredump 2>/dev/null | cut -f1 || echo 0)
-ls -1t /var/lib/systemd/coredump/core.* 2>/dev/null | tail -n +11 | while read -r f; do
+find /var/lib/systemd/coredump -maxdepth 1 -name 'core.*' -printf '%T@ %p\n' 2>/dev/null | sort -rn | tail -n +11 | cut -d' ' -f2- | while read -r f; do
     rm -f "$f"
 done
 after=$(du -sm /var/lib/systemd/coredump 2>/dev/null | cut -f1 || echo 0)
