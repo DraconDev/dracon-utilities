@@ -204,7 +204,8 @@
             # fixture key is `[DRACON_SECRET:...]` and validation
             # fails closed. They pass wherever the worktree is
             # smudged (notably the workspace `cargo test` CI job).
-            nativeCheckInputs = [ pkgs.git pkgs.openssh ];
+            # python3: the write-fence tests drive Python child processes.
+            nativeCheckInputs = [ pkgs.git pkgs.openssh pkgs.python3 ];
             # Fixtures run with AMBIENT machine gitconfig by design
             # (test_helpers.rs: identity, init.defaultBranch) — the
             # sandbox has none, so seed a throwaway identity plus a
@@ -300,7 +301,9 @@
             buildAndTestSubdir = "dracon-warden";
             # Warden doesn't need openssl/libgit2/libssh2, but they're
             # harmless to include via the shared commonArgs.
-            nativeCheckInputs = [ pkgs.git ];
+            # python3: the pre-push hook masks ciphertext with it, and the
+            # fail-closed and write-fence tests run Python directly.
+            nativeCheckInputs = [ pkgs.git pkgs.python3 ];
             # REMOVED 2026-10-03 (audit R4-M-13): the
             # `--skip filter_clean_encrypts_content_with_secret_marker`
             # dated to the 0.1.1 public-release commit with no recorded
