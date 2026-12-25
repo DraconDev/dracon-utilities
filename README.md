@@ -25,7 +25,7 @@ git clone https://github.com/DraconDev/dracon-utilities.git
 cd dracon-utilities
 # nested utility repos (see CONTRIBUTING for the clone list)
 git clone https://github.com/DraconDev/dracon-sync-background-auto-commit-multi-remote.git dracon-sync
-git clone https://github.com/DraconDev/dracon-system-disk-process-guard-doctor.git dracon-system
+git clone https://github.com/DraconDev/dracon-system.git dracon-system
 git clone https://github.com/DraconDev/dracon-warden.git dracon-warden
 cargo build --release --locked
 

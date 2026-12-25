@@ -23,14 +23,14 @@
         "lastModified": 1792670252,
         "narHash": "sha256-H75JvKtn51C5iTjQ5QEfbzOojUO45i5bNqrm7KLS4is=",
         "owner": "DraconDev",
-        "repo": "dracon-system-disk-process-guard-doctor",
+        "repo": "dracon-system",
         "rev": "a6036aa02cec749a83f97019982a088820a9d868",
         "type": "github"
       },
       "original": {
         "owner": "DraconDev",
         "ref": "main",
-        "repo": "dracon-system-disk-process-guard-doctor",
+        "repo": "dracon-system",
         "type": "github"
       }
     },

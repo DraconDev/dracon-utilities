@@ -36,7 +36,7 @@ directory, each with its own `.git/`, its own remotes
 (github + gitlab), its own history, tags, and CHANGELOG:
 
 - `dracon-sync/` → `github:DraconDev/dracon-sync-background-auto-commit-multi-remote` (+ gitlab mirror)
-- `dracon-system/` → `github:DraconDev/dracon-system-disk-process-guard-doctor` (+ gitlab mirror)
+- `dracon-system/` → `github:DraconDev/dracon-system` (+ gitlab mirror)
 - `dracon-warden/` → `github:DraconDev/dracon-warden` (+ gitlab mirror)
 
 > **CODEBERG IS ABANDONED (operator decision; disabled for the daemon

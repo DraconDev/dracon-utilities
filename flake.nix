@@ -25,7 +25,7 @@
       flake = false;
     };
     dracon-system-src = {
-      url = "github:DraconDev/dracon-system-disk-process-guard-doctor/main";
+      url = "github:DraconDev/dracon-system/main";
       flake = false;
     };
     dracon-warden-src = {

@@ -31,7 +31,7 @@ jobs:
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-system-disk-process-guard-doctor
+          repository: DraconDev/dracon-system
           ref: a6036aa02cec749a83f97019982a088820a9d868
           path: dracon-system
       - uses: actions/checkout@v4
@@ -84,7 +84,7 @@ jobs:
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-system-disk-process-guard-doctor
+          repository: DraconDev/dracon-system
           ref: a6036aa02cec749a83f97019982a088820a9d868
           path: dracon-system
       - uses: actions/checkout@v4
@@ -163,7 +163,7 @@ jobs:
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-system-disk-process-guard-doctor
+          repository: DraconDev/dracon-system
           ref: a6036aa02cec749a83f97019982a088820a9d868
           path: dracon-system
       - uses: actions/checkout@v4
@@ -219,7 +219,7 @@ jobs:
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-system-disk-process-guard-doctor
+          repository: DraconDev/dracon-system
           ref: a6036aa02cec749a83f97019982a088820a9d868
           path: dracon-system
       - uses: actions/checkout@v4
@@ -373,7 +373,7 @@ jobs:
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-system-disk-process-guard-doctor
+          repository: DraconDev/dracon-system
           ref: a6036aa02cec749a83f97019982a088820a9d868
           path: dracon-system
       - uses: actions/checkout@v4
@@ -464,7 +464,7 @@ jobs:
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-system-disk-process-guard-doctor
+          repository: DraconDev/dracon-system
           ref: a6036aa02cec749a83f97019982a088820a9d868
           path: dracon-system
       - uses: actions/checkout@v4
@@ -528,7 +528,7 @@ jobs:
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-system-disk-process-guard-doctor
+          repository: DraconDev/dracon-system
           ref: a6036aa02cec749a83f97019982a088820a9d868
           path: dracon-system
       - uses: actions/checkout@v4
