@@ -24,7 +24,7 @@ does not build; clone the utility repos next to it (see CONTRIBUTING Setup).
 git clone https://github.com/DraconDev/dracon-utilities.git
 cd dracon-utilities
 # nested utility repos (see CONTRIBUTING for the clone list)
-git clone https://github.com/DraconDev/dracon-sync-background-auto-commit-multi-remote.git dracon-sync
+git clone https://github.com/DraconDev/dracon-sync.git dracon-sync
 git clone https://github.com/DraconDev/dracon-system.git dracon-system
 git clone https://github.com/DraconDev/dracon-warden.git dracon-warden
 cargo build --release --locked
@@ -146,7 +146,7 @@ details per tool live in each directory's `CHANGELOG.md`, and the parent
 `CHANGELOG.md` is a frozen historical record.
 
 > History note: each utility originally lived in its own repo
-> (`DraconDev/dracon-sync-background-auto-commit-multi-remote`,
+> (`DraconDev/dracon-sync`,
 > `...-disk-process-guard-doctor`, `...-secret-encrypt-age-git-filter`).
 > Development happens in the nested standalone checkouts of those same repos,
 > cloned next to this meta-repo (the parent tracks no utility source).

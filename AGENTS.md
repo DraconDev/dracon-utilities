@@ -35,7 +35,7 @@ The 3 utilities live in directories under this
 directory, each with its own `.git/`, its own remotes
 (github + gitlab), its own history, tags, and CHANGELOG:
 
-- `dracon-sync/` → `github:DraconDev/dracon-sync-background-auto-commit-multi-remote` (+ gitlab mirror)
+- `dracon-sync/` → `github:DraconDev/dracon-sync` (+ gitlab mirror)
 - `dracon-system/` → `github:DraconDev/dracon-system` (+ gitlab mirror)
 - `dracon-warden/` → `github:DraconDev/dracon-warden` (+ gitlab mirror)
 

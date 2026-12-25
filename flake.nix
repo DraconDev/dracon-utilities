@@ -19,7 +19,7 @@
     # ci.yml `ref:`, and the local nested HEAD all agree, so moving a
     # utility is an explicit, reviewable lockfile change.
     dracon-sync-src = {
-      url = "github:DraconDev/dracon-sync-background-auto-commit-multi-remote/main";
+      url = "github:DraconDev/dracon-sync/main";
       # The utilities ship no flake.nix of their own; they are plain
       # source trees, not flakes.
       flake = false;

@@ -6,14 +6,14 @@
         "lastModified": 1792669063,
         "narHash": "sha256-cdd6mIrdgPwBAjNNRw1SVQfwxGrgR89qrqQA5pyKZSs=",
         "owner": "DraconDev",
-        "repo": "dracon-sync-background-auto-commit-multi-remote",
+        "repo": "dracon-sync",
         "rev": "baa1be0b12f53f5a09f4696956199d219cd77000",
         "type": "github"
       },
       "original": {
         "owner": "DraconDev",
         "ref": "main",
-        "repo": "dracon-sync-background-auto-commit-multi-remote",
+        "repo": "dracon-sync",
         "type": "github"
       }
     },

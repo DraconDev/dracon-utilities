@@ -45,7 +45,7 @@ path):
  cd dracon-utilities
 
  # Clone each nested standalone utility repo next to it
- git clone https://github.com/DraconDev/dracon-sync-background-auto-commit-multi-remote.git dracon-sync
+ git clone https://github.com/DraconDev/dracon-sync.git dracon-sync
  git clone https://github.com/DraconDev/dracon-system.git dracon-system
  git clone https://github.com/DraconDev/dracon-warden.git dracon-warden
 

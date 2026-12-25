@@ -39,7 +39,7 @@ LOCK = ROOT / "flake.lock"
 
 # checkout directory -> (flake lock node, CI `repository:` fragment)
 TARGETS = {
-    "dracon-sync": ("dracon-sync-src", "dracon-sync-background-auto-commit-multi-remote"),
+    "dracon-sync": ("dracon-sync-src", "dracon-sync"),
     "dracon-system": ("dracon-system-src", "dracon-system"),
     "dracon-warden": ("dracon-warden-src", "dracon-warden"),
 }

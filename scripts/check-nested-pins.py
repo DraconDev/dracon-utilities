@@ -24,7 +24,7 @@ SOURCES = {
     "dracon-warden": "dracon-warden-src",
 }
 GITHUB_REPOS = {
-    "dracon-sync": "dracon-sync-background-auto-commit-multi-remote",
+    "dracon-sync": "dracon-sync",
     "dracon-system": "dracon-system",
     "dracon-warden": "dracon-warden",
 }
