@@ -10,7 +10,7 @@ The commit-all policy means these are all in git history; this index
 is so you don't have to read 178 files to find the one you need.
 **Convention**: `docs/design/` = durable design + investigation docs;
 `docs/archive/` = superseded process iterations (kept for history);
-root `*.md` = canonical audits, release notes, and core files.
+root `*.md` = core files only (since 2026-12-25).
 
 > For how we work day-to-day (commit policy, daemon behavior,
 > forbidden actions, test discipline), read `../AGENTS.md` first —
@@ -20,8 +20,8 @@ root `*.md` = canonical audits, release notes, and core files.
 
 ## Canonical audits (root + archive)
 
-Pre-2026-08 audits live in `docs/archive/audits-2026-07/`; root holds only
-`AUDIT_FULL_2026-07-26.md` and the August rechecks.
+Pre-2026-08 audits live in `docs/archive/audits-2026-07/`, later ones in
+`docs/archive/audits/` (moved out of the root 2026-12-25).
 
 | File | What it is |
 |---|---|

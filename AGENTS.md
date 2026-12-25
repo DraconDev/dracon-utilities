@@ -11,7 +11,7 @@
 repos** (since 2026-09-11; operator decision: regular repos inside a
 repo, explicitly NO submodules). The parent tracks only meta files:
 `AGENTS.md`, `CHANGELOG.md` (frozen 2026-08-25, historical record),
-audit docs (`AUDIT-*.md`, `AUDIT_REPOS_*.md`), `.cargo/config.toml`,
+audit docs (`docs/archive/audits*/`), `.cargo/config.toml`,
 `.github/workflows/ci.yml`, and the workspace `Cargo.toml`/`Cargo.lock`.
 It does NOT track utility source — `dracon-sync/`, `dracon-system/`,
 `dracon-warden/` are gitignored at the parent level (see `.gitignore`
@@ -53,7 +53,7 @@ directory, each with its own `.git/`, its own remotes
 Utility releases are tagged in the NESTED repos
 (`dracon-sync-vX.Y.Z`, …); the monorepo-era unprefixed `vX.Y.Z` tags
 stay on the parent as a historical record. Per-utility release notes
-live at the nested repo roots; superseded ones are archived under
+live at the nested repo roots, newest only; superseded ones are archived under
 parent `docs/archive/release-notes/<utility>/`.
 
 The parent `Cargo.toml` is a plain `[workspace]` manifest listing the

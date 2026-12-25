@@ -157,3 +157,8 @@ web/games/wip/football-forever/docs/audit/
 # round fails trying to stage it. Ignored (stays on disk); the audit it
 # sourced is delivered and recorded in dracon-sync's tasklist doc.
 pi-session-2026-10-26T20-22-42-144Z_01a179e1-2ae0-713e-893c-7046dc476ee2.html
+# --- OPERATOR DECISION 2026-12-25 ---
+# These repositories are public. Agent session transcripts stay on this machine
+# (~/.local/share/dracon/session-logs); pi-session-* is already covered above.
+/codex-session-*.md
+/20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]-[0-9]*-*.txt
