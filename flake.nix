@@ -190,7 +190,7 @@
         packages = {
           dracon-sync = pkgs.rustPlatform.buildRustPackage (commonArgs // {
             pname = "dracon-sync";
-            version = crateVersion "0.113.95" draconSyncSrc;
+            version = crateVersion "0.115.0" draconSyncSrc;
             buildAndTestSubdir = "dracon-sync";
             cargoBuildFeatures = [ ];
             # CHANGED 2026-10-03 (audit R4-M-13): doCheck is ON — the old
@@ -258,7 +258,7 @@
 
           dracon-system = pkgs.rustPlatform.buildRustPackage (commonArgs // {
             pname = "dracon-system";
-            version = crateVersion "0.112.45" draconSystemSrc;
+            version = crateVersion "0.112.55" draconSystemSrc;
             buildAndTestSubdir = "dracon-system";
             nativeCheckInputs = [ pkgs.git pkgs.procps ];
             # Storage-cleanup fixtures deliberately write under $HOME (the
@@ -296,7 +296,7 @@
 
           dracon-warden = pkgs.rustPlatform.buildRustPackage (commonArgs // {
             pname = "dracon-warden";
-            version = crateVersion "0.113.16" draconWardenSrc;
+            version = crateVersion "0.113.22" draconWardenSrc;
             buildAndTestSubdir = "dracon-warden";
             # Warden doesn't need openssl/libgit2/libssh2, but they're
             # harmless to include via the shared commonArgs.
