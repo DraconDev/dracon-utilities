@@ -26,7 +26,7 @@ SOURCES = {
 GITHUB_REPOS = {
     "dracon-sync": "dracon-sync-background-auto-commit-multi-remote",
     "dracon-system": "dracon-system-disk-process-guard-doctor",
-    "dracon-warden": "dracon-warden-secret-encrypt-age-git-filter",
+    "dracon-warden": "dracon-warden",
 }
 LOCK_PACKAGES = {
     "dracon-sync": ("dracon-sync", ROOT / "dracon-sync"),

@@ -41,7 +41,7 @@ LOCK = ROOT / "flake.lock"
 TARGETS = {
     "dracon-sync": ("dracon-sync-src", "dracon-sync-background-auto-commit-multi-remote"),
     "dracon-system": ("dracon-system-src", "dracon-system-disk-process-guard-doctor"),
-    "dracon-warden": ("dracon-warden-src", "dracon-warden-secret-encrypt-age-git-filter"),
+    "dracon-warden": ("dracon-warden-src", "dracon-warden"),
 }
 
 # checkout directory -> flake.nix `*-src` variable for the crateVersion

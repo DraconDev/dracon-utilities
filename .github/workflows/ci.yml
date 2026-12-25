@@ -36,7 +36,7 @@ jobs:
           path: dracon-system
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-warden-secret-encrypt-age-git-filter
+          repository: DraconDev/dracon-warden
           ref: 2015add60e89d095d8facbae3abbdd298f8d55e4
           path: dracon-warden
 
@@ -89,7 +89,7 @@ jobs:
           path: dracon-system
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-warden-secret-encrypt-age-git-filter
+          repository: DraconDev/dracon-warden
           ref: 2015add60e89d095d8facbae3abbdd298f8d55e4
           path: dracon-warden
 
@@ -168,7 +168,7 @@ jobs:
           path: dracon-system
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-warden-secret-encrypt-age-git-filter
+          repository: DraconDev/dracon-warden
           ref: 2015add60e89d095d8facbae3abbdd298f8d55e4
           path: dracon-warden
 
@@ -224,7 +224,7 @@ jobs:
           path: dracon-system
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-warden-secret-encrypt-age-git-filter
+          repository: DraconDev/dracon-warden
           ref: 2015add60e89d095d8facbae3abbdd298f8d55e4
           path: dracon-warden
 
@@ -378,7 +378,7 @@ jobs:
           path: dracon-system
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-warden-secret-encrypt-age-git-filter
+          repository: DraconDev/dracon-warden
           ref: 2015add60e89d095d8facbae3abbdd298f8d55e4
           path: dracon-warden
 
@@ -469,7 +469,7 @@ jobs:
           path: dracon-system
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-warden-secret-encrypt-age-git-filter
+          repository: DraconDev/dracon-warden
           ref: 2015add60e89d095d8facbae3abbdd298f8d55e4
           path: dracon-warden
 
@@ -533,7 +533,7 @@ jobs:
           path: dracon-system
       - uses: actions/checkout@v4
         with:
-          repository: DraconDev/dracon-warden-secret-encrypt-age-git-filter
+          repository: DraconDev/dracon-warden
           ref: 2015add60e89d095d8facbae3abbdd298f8d55e4
           path: dracon-warden
 

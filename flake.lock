@@ -40,14 +40,14 @@
         "lastModified": 1792594135,
         "narHash": "sha256-OUhazwVvosqw+4oRWmLfh0WYUAutDY5bSSKTYRZKfnA=",
         "owner": "DraconDev",
-        "repo": "dracon-warden-secret-encrypt-age-git-filter",
+        "repo": "dracon-warden",
         "rev": "2015add60e89d095d8facbae3abbdd298f8d55e4",
         "type": "github"
       },
       "original": {
         "owner": "DraconDev",
         "ref": "main",
-        "repo": "dracon-warden-secret-encrypt-age-git-filter",
+        "repo": "dracon-warden",
         "type": "github"
       }
     },

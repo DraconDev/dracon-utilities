@@ -47,7 +47,7 @@ path):
  # Clone each nested standalone utility repo next to it
  git clone https://github.com/DraconDev/dracon-sync-background-auto-commit-multi-remote.git dracon-sync
  git clone https://github.com/DraconDev/dracon-system-disk-process-guard-doctor.git dracon-system
- git clone https://github.com/DraconDev/dracon-warden-secret-encrypt-age-git-filter.git dracon-warden
+ git clone https://github.com/DraconDev/dracon-warden.git dracon-warden
 
 # Optional local diagnostics
 ./doctor.sh

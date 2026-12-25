@@ -29,7 +29,7 @@
       flake = false;
     };
     dracon-warden-src = {
-      url = "github:DraconDev/dracon-warden-secret-encrypt-age-git-filter/main";
+      url = "github:DraconDev/dracon-warden/main";
       flake = false;
     };
   };

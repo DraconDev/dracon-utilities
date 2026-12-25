@@ -37,7 +37,7 @@ directory, each with its own `.git/`, its own remotes
 
 - `dracon-sync/` → `github:DraconDev/dracon-sync-background-auto-commit-multi-remote` (+ gitlab mirror)
 - `dracon-system/` → `github:DraconDev/dracon-system-disk-process-guard-doctor` (+ gitlab mirror)
-- `dracon-warden/` → `github:DraconDev/dracon-warden-secret-encrypt-age-git-filter` (+ gitlab mirror)
+- `dracon-warden/` → `github:DraconDev/dracon-warden` (+ gitlab mirror)
 
 > **CODEBERG IS ABANDONED (operator decision; disabled for the daemon
 > 2026-08-13, re-confirmed 2026-11-15).** The account-wide 85 GiB quota is
