@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
+          ref: 4292fcedea34965ba385136187bd18b8341bb0a6
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
@@ -80,7 +80,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
+          ref: 4292fcedea34965ba385136187bd18b8341bb0a6
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
@@ -159,7 +159,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
+          ref: 4292fcedea34965ba385136187bd18b8341bb0a6
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
@@ -215,7 +215,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
+          ref: 4292fcedea34965ba385136187bd18b8341bb0a6
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
@@ -369,7 +369,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
+          ref: 4292fcedea34965ba385136187bd18b8341bb0a6
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
@@ -460,7 +460,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
+          ref: 4292fcedea34965ba385136187bd18b8341bb0a6
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
@@ -524,7 +524,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-sync
-          ref: 7d749745699808f9fcbfbcdd4322bc2057c4898a
+          ref: 4292fcedea34965ba385136187bd18b8341bb0a6
           path: dracon-sync
       - uses: actions/checkout@v4
         with:
