@@ -3,11 +3,11 @@
     "dracon-sync-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798242109,
-        "narHash": "sha256-tZ6YTbM5yFG/rU0U2BnnML4Vqd1WfD3yg2oeoEXeZ1Q=",
+        "lastModified": 1798243655,
+        "narHash": "sha256-2yHjDQvM4S1mjTtkDS/geXARUkUoTluPzpy0v4xIwLk=",
         "owner": "DraconDev",
         "repo": "dracon-sync",
-        "rev": "4292fcedea34965ba385136187bd18b8341bb0a6",
+        "rev": "90bf9827379334b752b80b59fae321682b38d3a1",
         "type": "github"
       },
       "original": {
