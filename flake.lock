@@ -37,11 +37,11 @@
     "dracon-warden-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1798243904,
-        "narHash": "sha256-kVAuxDmY29QV5KRMRSiT+I09ZwRH9CnWkhmCg3ph74w=",
+        "lastModified": 1798244645,
+        "narHash": "sha256-k5060mGSEOahD2mwpFMacl9lOxmsecxf03MAqxDsW74=",
         "owner": "DraconDev",
         "repo": "dracon-warden",
-        "rev": "1e673db82999135a79b716c8511b3104fad79950",
+        "rev": "dc72a6ead939b194cf06e58cffe205967835e56d",
         "type": "github"
       },
       "original": {
