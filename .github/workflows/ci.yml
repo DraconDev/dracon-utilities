@@ -37,7 +37,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: cffd8d9708c08f4cad1eac8081432f84deb389d2
+          ref: 1e673db82999135a79b716c8511b3104fad79950
           path: dracon-warden
 
 
@@ -90,7 +90,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: cffd8d9708c08f4cad1eac8081432f84deb389d2
+          ref: 1e673db82999135a79b716c8511b3104fad79950
           path: dracon-warden
 
 
@@ -169,7 +169,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: cffd8d9708c08f4cad1eac8081432f84deb389d2
+          ref: 1e673db82999135a79b716c8511b3104fad79950
           path: dracon-warden
 
 
@@ -225,7 +225,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: cffd8d9708c08f4cad1eac8081432f84deb389d2
+          ref: 1e673db82999135a79b716c8511b3104fad79950
           path: dracon-warden
 
       - name: Install shellcheck
@@ -379,7 +379,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: cffd8d9708c08f4cad1eac8081432f84deb389d2
+          ref: 1e673db82999135a79b716c8511b3104fad79950
           path: dracon-warden
 
 
@@ -470,7 +470,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: cffd8d9708c08f4cad1eac8081432f84deb389d2
+          ref: 1e673db82999135a79b716c8511b3104fad79950
           path: dracon-warden
 
 
@@ -534,7 +534,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: DraconDev/dracon-warden
-          ref: cffd8d9708c08f4cad1eac8081432f84deb389d2
+          ref: 1e673db82999135a79b716c8511b3104fad79950
           path: dracon-warden
 
       - name: Install Nix
