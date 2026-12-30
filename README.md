@@ -161,3 +161,7 @@ in [docs/README.md](docs/README.md) (design index).
 ## License
 
 MIT — see [LICENSE](LICENSE) for details.
+
+---
+
+More Rust crates and tools by Dracon: [dracon.uk/crates](https://dracon.uk/crates)
